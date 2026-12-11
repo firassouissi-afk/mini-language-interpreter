@@ -35,6 +35,8 @@ while x < 8:
 print(x)
 ```
 
+The program prints `8`. Loops share a 10,000-statement execution budget to stop runaway scripts.
+
 ## How it works
 
 The standard parser creates a syntax tree; a strict evaluator executes only supported node types. A statement budget prevents runaway loops.
@@ -42,8 +44,10 @@ The standard parser creates a syntax tree; a strict evaluator executes only supp
 ## Project structure
 
 ```text
-main.py
-tests/
+17-mini-language-interpreter/
+├── main.py
+└── tests/
+    └── test_interpreter.py
 ```
 
 ## Running the tests
